@@ -78,9 +78,10 @@ and are reported, never faked — see `word-capabilities`.
   coordinates before the outline is settled
 - use `sections[].title` for headings — it maps to `Heading 1` and anchors
   the TOC
-- TOC and PAGE fields are written as real Word field instructions. Word
-  fills in the results when the document is opened; say so in the hand-off
-  rather than implying the page numbers already exist.
+- TOC and PAGE fields are written as real Word field instructions. Their
+  results require Word to refresh the fields; opening the document alone does
+  not establish that this happened. Say so in the hand-off rather than implying
+  the page numbers already exist.
 - `fields` with `kind: page` land in the footer automatically; a `toc` field
   is inserted at the top of the body.
 

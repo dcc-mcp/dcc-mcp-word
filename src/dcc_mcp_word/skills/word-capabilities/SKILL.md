@@ -32,7 +32,7 @@ The grade of a capability is evidence, not confidence:
 | Grade | Meaning |
 |---|---|
 | `verified` | Covered by a CI-green headless test. No Word installation involved. |
-| `host_limited` | Requires desktop Word (COM). The artifact is structurally valid without it, but the value only materializes when Word opens the file. |
+| `host_limited` | Requires desktop Word (COM). The artifact is structurally valid without it, but field values require Word to refresh them. |
 | `unimplemented` | Not built. Reported instead of silently degrading. |
 
 v0.1.0: document compile, read-back verification, paragraph / list / table /

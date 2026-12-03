@@ -3,7 +3,7 @@
 Word adapter for the DCC-MCP ecosystem — thin application layer over
 [dcc-mcp-office](https://github.com/dcc-mcp/dcc-mcp-office).
 
-**Status: v0.1.0 — headless compile path live.** Word IR → Open XML compile →
+**Status: v0.1.2 — headless compile path live.** Word IR → Open XML compile →
 read-back verification runs end to end with **no Word installation**, and the
 gate runs headless in CI. Field/TOC refresh, document reflow and
 track-changes inspection are `host_limited`: declared, graded, and never
@@ -11,7 +11,7 @@ claimed as verified.
 
 > The old blocker note ("blocked on the `dcc-mcp-office` M1 release") is
 > **stale and removed**. `dcc-mcp-office` shipped M1 in v0.2.0 (2026-08-16)
-> and is now at v0.2.3; the Word IR (`crates/office-ir`, `pub mod word`,
+> and has since released newer versions; the Word IR (`crates/office-ir`, `pub mod word`,
 > proposal §13.3) and the `WordBackend.cs` COM backend have been present
 > since then. The three placeholder repos stalled on an unreviewed blocker
 > note, not on a technical wall.
@@ -36,7 +36,7 @@ This block is generated from the catalog entry in
 Re-run the generator after changing the catalog.
 <!-- dcc-mcp-coverage-pointer:end -->
 
-## What v0.1.0 does
+## Capabilities
 
 | Capability | Grade | Meaning |
 |---|---|---|
@@ -107,11 +107,12 @@ two halves of `word.document.reflow` are graded separately:
 - *Reflowing, re-paginating, and refreshing field results* needs Word, and is
   `host_limited`.
 
-A `TOC` field is written as a real field instruction. Word fills in the
-entries when the document is opened — verified on a Word 365 host: before
-`Fields.Update()` the TOC shows its placeholder, after it shows
-`Schedule→1, Safety→2`. See
-[`examples/com-verification.json`](examples/com-verification.json).
+A `TOC` field is written as a real field instruction. Its entries require a
+field refresh in Word; opening the document alone does not establish that they
+were refreshed. In the recorded COM example, the TOC shows its placeholder
+before `Fields.Update()` and `Schedule→1, Safety→2` afterward. See
+[`examples/com-verification.json`](examples/com-verification.json). This record
+does not establish the Word version or verify the adapter's host-limited path.
 
 ## Test
 

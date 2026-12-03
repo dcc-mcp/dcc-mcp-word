@@ -10,7 +10,7 @@ compile + read-back path, capability grading and the office-host launcher.
 Shared machinery (protocol, IR envelope, C# COM runtime, jobs, security
 policy) comes from `dcc-mcp-office` + `dcc-mcp-core`.
 
-**Current status:** v0.1.0 — headless path live. Word IR → Open XML compile →
+**Current status:** v0.1.2 — headless path live. Word IR → Open XML compile →
 read-back verification runs end to end with **no Word installation**, and the
 gate runs headless in CI. Field/TOC refresh, document reflow and
 track-changes inspection are `host_limited`: declared, graded, and never
