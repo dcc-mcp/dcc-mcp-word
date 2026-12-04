@@ -53,6 +53,25 @@ Run `dcc-mcp-word capabilities` for the machine-readable report, or
 
 ## Install
 
+The DCC-MCP CLI is the standard installation and activation path. Install
+`dccmcp` (also available as `dcc-mcp-cli` on older installations) from the
+[DCC-MCP CLI distribution](https://github.com/dcc-mcp/dcc-mcp-cli), then
+install the adapter and its bundled skills from the catalog:
+
+```bash
+dccmcp marketplace search --query dcc-mcp-word
+dccmcp marketplace install dcc-mcp-word --reload
+```
+
+If your CLI build does not provide `dccmcp`, use the compatibility entry
+point `dcc-mcp-cli` with the same arguments. After installing, restart the
+running adapter or ask the agent to discover the Word tools again. The two
+bundled skills are `word-document` (compile, validate and inspect documents)
+and `word-capabilities` (grading report and host preflight).
+
+For Python-only or host-side environments that do not use the shared CLI,
+the wheel remains available as a supplement:
+
 ```bash
 pip install dcc-mcp-word          # adapter only (stdlib + dcc-mcp-core)
 pip install "dcc-mcp-word[headless]"   # + python-docx, for the compile path
@@ -62,6 +81,20 @@ pip install "dcc-mcp-word[headless]"   # + python-docx, for the compile path
 `openpyxl`: importing the package never pulls it, so the adapter stays
 installable inside DCCs that pin their own version. A test enforces this
 (`tests/test_runtime_purity.py`).
+
+## Enable
+
+Verify the adapter locally before handing it to an agent:
+
+```bash
+dcc-mcp-word capabilities
+dcc-mcp-word preflight
+```
+
+`capabilities` prints the machine-readable grading report. `preflight`
+checks the host matrix and exits non-zero when a required component is
+missing. Host-limited features need desktop Word and the optional Office
+host sidecar; the headless compile path does not.
 
 ## Quick start
 
