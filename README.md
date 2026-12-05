@@ -53,15 +53,75 @@ Run `dcc-mcp-word capabilities` for the machine-readable report, or
 
 ## Install
 
+The official `dccmcp` CLI (also available under the compatibility name
+`dcc-mcp-cli`) from the
+[DCC-MCP CLI distribution](https://github.com/dcc-mcp/dcc-mcp-cli) is the
+standard installation and activation path. Resolve and install `dcc-mcp-word`
+from the official release catalog:
+
 ```bash
-pip install dcc-mcp-word          # adapter only (stdlib + dcc-mcp-core)
-pip install "dcc-mcp-word[headless]"   # + python-docx, for the compile path
+dccmcp dcc-types
+dccmcp install --dcc-type word --json             # review the SHA-256-verified plan
+dccmcp install --dcc-type word --execute --json   # execute after consent
+```
+
+Pass `--python <path>` if you want the adapter installed into a specific
+Python interpreter. The two bundled skills — `word-document` (compile,
+validate, and inspect documents) and `word-capabilities` (grading report and
+host preflight) — ship inside the wheel and require no separate marketplace
+install.
+
+Use `marketplace` only if you want optional community skill packages for Word:
+
+```bash
+dccmcp marketplace search --dcc word
+dccmcp marketplace install <package-name> --dcc word
+```
+
+For Python-only or host-side environments that do not use the shared CLI,
+the wheel remains available as a supplement:
+
+```bash
+pip install dcc-mcp-word              # adapter only (stdlib + dcc-mcp-core)
+pip install "dcc-mcp-word[headless]"  # + python-docx, for the compile path
 ```
 
 `python-docx` is an **opt-in extra**, matching how `dcc-mcp-excel` treats
 `openpyxl`: importing the package never pulls it, so the adapter stays
 installable inside DCCs that pin their own version. A test enforces this
 (`tests/test_runtime_purity.py`).
+
+## Enable
+
+Installing the package stages files only — it does **not** start a live
+session. Start the adapter server (for example `dcc-mcp-word serve`, or your
+host sidecar) so it registers in the shared FileRegistry, then verify and
+activate it through the shared CLI:
+
+```bash
+dccmcp doctor
+dccmcp list
+dccmcp wait-ready --dcc-type word
+dccmcp reload-skills --dcc-type word
+```
+
+`doctor` reports CLI/server defaults and registry diagnostics, `list` confirms
+the live `word` instance is registered, `wait-ready --dcc-type word` waits
+until the instance reports readiness, and `reload-skills --dcc-type word`
+re-scans skill paths after adding optional community skills. Once ready, list
+or search callable tools with `dccmcp search --dcc-type word`.
+
+For local adapter self-checks without a running gateway or registry:
+
+```bash
+dcc-mcp-word capabilities
+dcc-mcp-word preflight
+```
+
+`capabilities` prints the machine-readable grading report. `preflight`
+checks the host matrix and exits non-zero when a required component is
+missing. Host-limited features need desktop Word and the optional Office
+host sidecar; the headless compile path does not.
 
 ## Quick start
 
