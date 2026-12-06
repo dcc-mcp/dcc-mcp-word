@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.1.3](https://github.com/dcc-mcp/dcc-mcp-word/compare/v0.1.2...v0.1.3) (2026-12-05)
+
+
+### Documentation
+
+* align CLI install flow and Core baseline ([7b7216d](https://github.com/dcc-mcp/dcc-mcp-word/commit/7b7216d72bf228371eb46b34c8f15d8c6fb06277))
+* align CLI install flow and Core baseline ([63e2155](https://github.com/dcc-mcp/dcc-mcp-word/commit/63e2155758f2a8e98d8765184db10b717679b9ff))
+* clarify Word version and field evidence ([96d6a91](https://github.com/dcc-mcp/dcc-mcp-word/commit/96d6a91d68cc9f756da373a9df78bc00512e1ff2))
+* refresh the generated DCC-MCP host matrix pointer ([2540e55](https://github.com/dcc-mcp/dcc-mcp-word/commit/2540e55d89cb068c3171c0478a60d916e07ee521))
+* refresh the generated DCC-MCP host matrix pointer ([7372652](https://github.com/dcc-mcp/dcc-mcp-word/commit/73726522e8577f09266368546259ded55c195a20))
+* refresh the generated DCC-MCP host matrix pointer ([#10](https://github.com/dcc-mcp/dcc-mcp-word/issues/10)) ([a29644a](https://github.com/dcc-mcp/dcc-mcp-word/commit/a29644aab7f49d7bd8afb96930aead360d21cfdb))
+* use dccmcp install and activation commands in README ([03b4957](https://github.com/dcc-mcp/dcc-mcp-word/commit/03b4957e33ac48aeff14f6239ccfc6e499d3a46a))
+
 ## [0.1.2](https://github.com/dcc-mcp/dcc-mcp-word/compare/v0.1.1...v0.1.2) (2026-10-17)
 
 
