@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "source": "dcc-mcp/artwork",
+  "revision": "93d5f7b55ddb6877c1e3857d3e64252e6b17d667",
+  "parent": "0.2.0-rc.1",
+  "host": "word",
+  "product": "DCC Buddy for Word",
+  "manifest": "studio/adapters/manifest.json",
+  "manifestSha256": "29e3a18cd433cdf2c53e8a2fc39cbd134d61b2cbda1989c59490e35a804f4e74",
+  "status": "candidate",
+  "signoff": "pending",
+  "usage": {
+    "readmes": [
+      "README.md"
+    ],
+    "installation": "README.md",
+    "wheel": "dcc_mcp_word/artwork",
+    "colors": "unchanged",
+    "minimumWidth": {
+      "lockup": 480,
+      "icon": 16
+    }
+  },
+  "files": [
+    {
+      "source": "studio/adapters/word/lockup-light.svg",
+      "path": "docs/assets/dcc-buddy-word.svg",
+      "sha256": "ebb18e2df72ad51a7a71c5d1c4bea74cffdea0a8d8a1e3863b43a47f6fc08d9a"
+    },
+    {
+      "source": "studio/adapters/word/lockup-dark.svg",
+      "path": "docs/assets/dcc-buddy-word-dark.svg",
+      "sha256": "0c58b14edd4fc54317bbf090efe950371a69340dfa5bb7a5f887c894b50e23ce"
+    },
+    {
+      "source": "studio/adapters/word/icon-light.svg",
+      "path": "docs/assets/dcc-buddy-word-icon.svg",
+      "sha256": "5dc0617e4511662a2149f9b074adc37a2ab5306e7cac619ac758793514bc7958"
+    },
+    {
+      "source": "studio/adapters/word/icon-dark.svg",
+      "path": "docs/assets/dcc-buddy-word-icon-dark.svg",
+      "sha256": "18557d29e8c19ff11ff5199ac8278d879861982943755e72afc2f87a8f12b40e"
+    }
+  ]
+}

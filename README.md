@@ -1,4 +1,11 @@
-# dcc-mcp-word
+# DCC Buddy for Word
+
+<picture>
+  <source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dcc-mcp/artwork/93d5f7b55ddb6877c1e3857d3e64252e6b17d667/studio/adapters/word/icon-dark.svg" width="32" height="32">
+  <source media="(max-width: 540px)" srcset="https://raw.githubusercontent.com/dcc-mcp/artwork/93d5f7b55ddb6877c1e3857d3e64252e6b17d667/studio/adapters/word/icon-light.svg" width="32" height="32">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dcc-mcp/artwork/93d5f7b55ddb6877c1e3857d3e64252e6b17d667/studio/adapters/word/lockup-dark.svg">
+  <img src="https://raw.githubusercontent.com/dcc-mcp/artwork/93d5f7b55ddb6877c1e3857d3e64252e6b17d667/studio/adapters/word/lockup-light.svg" alt="DCC Buddy for Word" width="600">
+</picture>
 
 Word adapter for the DCC-MCP ecosystem — thin application layer over
 [dcc-mcp-office](https://github.com/dcc-mcp/dcc-mcp-office).
@@ -18,14 +25,14 @@ claimed as verified.
 
 <!-- dcc-mcp-coverage-pointer:start -->
 <!-- Generated from dcc-mcp-catalog.yml by scripts/generate_adapter_pointer.py in dcc-mcp/dcc-mcp-core. Do not edit by hand. -->
-## Part of the DCC-MCP host matrix
+## Part of the DCC Buddy host matrix
 
-**dcc-mcp-word** — Word adapter for DCC-MCP — headless Word IR to DOCX compile with
+**dcc-mcp-word** — Word adapter for DCC Buddy — headless Word IR to DOCX compile with
 read-back verification over the dcc-mcp-office runtime.
 
-It is one of **49 host adapters** in the DCC-MCP catalog. Every adapter speaks the same
-MCP protocol and builds on the same core runtime contract; each one exposes the tools
-its own host needs on top of that.
+It is one of **49 host adapters** in the DCC Buddy catalog. Every adapter speaks the
+same MCP protocol and builds on the same core runtime contract; each one exposes the
+tools its own host needs on top of that.
 
 - [All host adapters and install metadata](https://dcc-mcp.github.io/ecosystem)
 - [Host matrix on the core README](https://github.com/dcc-mcp/dcc-mcp-core#readme)
@@ -53,9 +60,17 @@ Run `dcc-mcp-word capabilities` for the machine-readable report, or
 
 ## Install
 
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dcc-mcp/artwork/93d5f7b55ddb6877c1e3857d3e64252e6b17d667/studio/adapters/word/icon-dark.svg">
+    <img src="https://raw.githubusercontent.com/dcc-mcp/artwork/93d5f7b55ddb6877c1e3857d3e64252e6b17d667/studio/adapters/word/icon-light.svg" width="32" height="32" alt="" align="middle">
+  </picture>
+  Use <code>dcc-mcp-word serve</code> to expose the skill packs. Headless compilation and read-back require no desktop Word add-in.
+</p>
+
 The official `dccmcp` CLI (also available under the compatibility name
 `dcc-mcp-cli`) from the
-[DCC-MCP CLI distribution](https://github.com/dcc-mcp/dcc-mcp-cli) is the
+[DCC Buddy CLI distribution](https://github.com/dcc-mcp/dcc-mcp-cli) is the
 standard installation and activation path. Resolve and install `dcc-mcp-word`
 from the official release catalog:
 
