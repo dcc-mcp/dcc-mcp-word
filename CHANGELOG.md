@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.1.4](https://github.com/dcc-mcp/dcc-mcp-word/compare/v0.1.3...v0.1.4) (2026-12-12)
+
+
+### Features
+
+* refresh DCC Buddy branding for Word ([08bfd3a](https://github.com/dcc-mcp/dcc-mcp-word/commit/08bfd3abaceff71239144fe27a2011d3427a4f03))
+* refresh DCC Buddy branding for Word ([8868e60](https://github.com/dcc-mcp/dcc-mcp-word/commit/8868e6038ed1f32f07f8f34cee331a943f839a68))
+
+
+### Documentation
+
+* pin published package images to the artwork revision ([03bbb62](https://github.com/dcc-mcp/dcc-mcp-word/commit/03bbb62691a2524e5d2f5be2cd9dc37beb251742))
+* regenerate the DCC Buddy host matrix pointer ([9d4ea89](https://github.com/dcc-mcp/dcc-mcp-word/commit/9d4ea8979fcc41c737c57c1fa3b53030a94c6f3a))
+
 ## [0.1.3](https://github.com/dcc-mcp/dcc-mcp-word/compare/v0.1.2...v0.1.3) (2026-12-05)
 
 
