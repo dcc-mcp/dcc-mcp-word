@@ -81,7 +81,7 @@ def main(argv: Sequence[str] | None = None) -> None:
 
     parser = argparse.ArgumentParser(
         prog="dcc-mcp-word",
-        description="Standalone Word adapter (thin layer over the dcc-mcp-office runtime)",
+        description="DCC Buddy for Word — Document compilation and verification.",
     )
     sub = parser.add_subparsers(dest="command", required=True)
     p = sub.add_parser("capabilities", help="print the capability grading report")

@@ -1,4 +1,11 @@
-# dcc-mcp-word
+# DCC Buddy for Word
+
+<picture>
+  <source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="docs/assets/dcc-buddy-word-icon-dark.svg" width="32" height="32">
+  <source media="(max-width: 540px)" srcset="docs/assets/dcc-buddy-word-icon.svg" width="32" height="32">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dcc-buddy-word-dark.svg">
+  <img src="docs/assets/dcc-buddy-word.svg" alt="DCC Buddy for Word" width="600">
+</picture>
 
 Word adapter for the DCC-MCP ecosystem — thin application layer over
 [dcc-mcp-office](https://github.com/dcc-mcp/dcc-mcp-office).
@@ -53,9 +60,17 @@ Run `dcc-mcp-word capabilities` for the machine-readable report, or
 
 ## Install
 
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dcc-buddy-word-icon-dark.svg">
+    <img src="docs/assets/dcc-buddy-word-icon.svg" width="32" height="32" alt="" align="middle">
+  </picture>
+  Use <code>dcc-mcp-word serve</code> to expose the skill packs. Headless compilation and read-back require no desktop Word add-in.
+</p>
+
 The official `dccmcp` CLI (also available under the compatibility name
 `dcc-mcp-cli`) from the
-[DCC-MCP CLI distribution](https://github.com/dcc-mcp/dcc-mcp-cli) is the
+[DCC Buddy CLI distribution](https://github.com/dcc-mcp/dcc-mcp-cli) is the
 standard installation and activation path. Resolve and install `dcc-mcp-word`
 from the official release catalog:
 
