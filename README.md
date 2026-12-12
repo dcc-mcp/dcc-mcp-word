@@ -1,10 +1,10 @@
 # DCC Buddy for Word
 
 <picture>
-  <source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="docs/assets/dcc-buddy-word-icon-dark.svg" width="32" height="32">
-  <source media="(max-width: 540px)" srcset="docs/assets/dcc-buddy-word-icon.svg" width="32" height="32">
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dcc-buddy-word-dark.svg">
-  <img src="docs/assets/dcc-buddy-word.svg" alt="DCC Buddy for Word" width="600">
+  <source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dcc-mcp/artwork/93d5f7b55ddb6877c1e3857d3e64252e6b17d667/studio/adapters/word/icon-dark.svg" width="32" height="32">
+  <source media="(max-width: 540px)" srcset="https://raw.githubusercontent.com/dcc-mcp/artwork/93d5f7b55ddb6877c1e3857d3e64252e6b17d667/studio/adapters/word/icon-light.svg" width="32" height="32">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dcc-mcp/artwork/93d5f7b55ddb6877c1e3857d3e64252e6b17d667/studio/adapters/word/lockup-dark.svg">
+  <img src="https://raw.githubusercontent.com/dcc-mcp/artwork/93d5f7b55ddb6877c1e3857d3e64252e6b17d667/studio/adapters/word/lockup-light.svg" alt="DCC Buddy for Word" width="600">
 </picture>
 
 Word adapter for the DCC-MCP ecosystem — thin application layer over
@@ -62,8 +62,8 @@ Run `dcc-mcp-word capabilities` for the machine-readable report, or
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dcc-buddy-word-icon-dark.svg">
-    <img src="docs/assets/dcc-buddy-word-icon.svg" width="32" height="32" alt="" align="middle">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dcc-mcp/artwork/93d5f7b55ddb6877c1e3857d3e64252e6b17d667/studio/adapters/word/icon-dark.svg">
+    <img src="https://raw.githubusercontent.com/dcc-mcp/artwork/93d5f7b55ddb6877c1e3857d3e64252e6b17d667/studio/adapters/word/icon-light.svg" width="32" height="32" alt="" align="middle">
   </picture>
   Use <code>dcc-mcp-word serve</code> to expose the skill packs. Headless compilation and read-back require no desktop Word add-in.
 </p>
