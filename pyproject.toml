@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "dcc-mcp-word"
-version = "0.1.3"
+version = "0.1.4"
 description = "DCC Buddy for Word — Headless Word IR compilation and DOCX read-back verification"
 authors = [{ name = "Long Hao", email = "hal.long@outlook.com" }]
 readme = "README.md"
