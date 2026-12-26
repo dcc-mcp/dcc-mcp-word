@@ -30,7 +30,7 @@ claimed as verified.
 **dcc-mcp-word** — Word adapter for DCC Buddy — headless Word IR to DOCX compile with
 read-back verification over the dcc-mcp-office runtime.
 
-It is one of **49 host adapters** in the DCC Buddy catalog. Every adapter speaks the
+It is one of **51 host adapters** in the DCC Buddy catalog. Every adapter speaks the
 same MCP protocol and builds on the same core runtime contract; each one exposes the
 tools its own host needs on top of that.
 
