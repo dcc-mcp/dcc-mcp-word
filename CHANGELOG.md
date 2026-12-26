@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.1.5](https://github.com/dcc-mcp/dcc-mcp-word/compare/v0.1.4...v0.1.5) (2026-12-26)
+
+
+### Bug Fixes
+
+* **ci:** pin vx-just-toolchain workflow to vx-org release ([fd18e32](https://github.com/dcc-mcp/dcc-mcp-word/commit/fd18e32a851aa01406997297818da590660fe8ca))
+
+
+### Documentation
+
+* refresh the generated DCC Buddy host matrix pointer ([c66169c](https://github.com/dcc-mcp/dcc-mcp-word/commit/c66169cd5a8aea32f53dfe2203e6f07e0d4fe316))
+* refresh the generated DCC Buddy host matrix pointer ([692516b](https://github.com/dcc-mcp/dcc-mcp-word/commit/692516b57091fb7c7817eebd95239024d1aa6d80))
+
 ## [0.1.4](https://github.com/dcc-mcp/dcc-mcp-word/compare/v0.1.3...v0.1.4) (2026-12-12)
 
 
